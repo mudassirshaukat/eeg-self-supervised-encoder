@@ -1,5 +1,4 @@
 # Masked self-supervised EEG representation learning
-AI-assisted research portfolio experiment, completed on Kaggle GPU (29 December 2026). This is not a clinical or deployment claim.
 
 ## Question
 Does masked temporal reconstruction pretraining improve frozen linear-probe motor imagery classification for previously unseen participants compared with the same randomly initialized encoder?
@@ -28,5 +27,3 @@ Interpretation: this specific masked reconstruction and frozen mean/std pooling 
 
 Recorded experiment outputs (repository root): ssl_evaluation.json and ssl_fold_metrics.csv.
 
-## Development and scope
-This exploratory portfolio project was developed with AI assistance. The recorded results are from actual Kaggle runs; reproduction requires downloading the cited public dataset through the supplied code. Source code and evaluation artifacts are provided for review; datasets and model checkpoints are not distributed here.
