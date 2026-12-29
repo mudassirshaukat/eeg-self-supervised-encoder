@@ -1,0 +1,9 @@
+data/
+__pycache__/
+*.edf
+*.pt
+
+.env
+.env.*
+*.pem
+*.key
